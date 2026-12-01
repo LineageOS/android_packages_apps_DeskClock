@@ -33,7 +33,7 @@
     <string name="alarm_tomorrow">明天</string>
     <string name="alarm_today">今天</string>
     <string name="alarm_alert_dismiss_text">關閉</string>
-    <string name="alarm_missed_title">聽不到鬧鐘</string>
+    <string name="alarm_missed_title">已錯過的鬧鐘</string>
     <string name="alarm_missed_text"><xliff:g id="ALARM_TIME">%1$s</xliff:g> - <xliff:g id="ALARM_LABEL">%2$s</xliff:g></string>
     <string name="alarm_alert_snoozed_text">已延後</string>
     <plurals name="alarm_alert_snooze_duration">
@@ -55,9 +55,9 @@
     <string name="timer_notifications_minutes_seconds"><xliff:g id="REMAINING"> %3$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g> <xliff:g id="SECONDS"> %4$s</xliff:g></string>
     <string name="timer_notifications_hours_seconds"><xliff:g id="REMAINING"> %3$s</xliff:g> <xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="SECONDS"> %4$s</xliff:g></string>
     <string name="timer_notifications_hours_minutes_seconds"><xliff:g id="REMAINING"> %3$s</xliff:g> <xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES"> %2$s</xliff:g> <xliff:g id="SECONDS"> %4$s</xliff:g></string>
-    <string name="timer_accessibility_one_minute_added">計時器延長咗一分鐘，<xliff:g id="TIME">%1$s</xliff:g></string>
+    <string name="timer_accessibility_one_minute_added">計時器已延長 1 分鐘，<xliff:g id="TIME" example="5 hours remaining">%1$s</xliff:g></string>
     <string name="timer_accessibility_stopped">計時器已經暫停，<xliff:g id="TIME">%1$s</xliff:g></string>
-    <string name="timer_accessibility_started">宜家計緊時，<xliff:g id="TIME">%1$s</xliff:g></string>
+    <string name="timer_accessibility_started">正在計時，<xliff:g id="TIME" example="5 hours remaining">%1$s</xliff:g></string>
     <string name="timer_remaining_single">尚餘</string>
     <string name="timer_remaining_multiple">尚餘</string>
     <string-array name="alarm_set">
@@ -191,6 +191,7 @@
     <string name="menu_item_sort_by_gmt_offset">按時間排序</string>
     <string name="menu_item_sort_by_name">按名稱排序</string>
     <string name="selected_cities_label">選取的城市</string>
+    <string name="sw_resume_button">繼續</string>
     <string name="sw_reset_button">重設</string>
     <string name="sw_start_button">開始</string>
     <string name="sw_pause_button">暫停</string>
@@ -227,6 +228,7 @@
     <string name="timer_reset_all">重設所有計時器</string>
     <string name="hours_minutes_seconds"><xliff:g id="HOURS">%1$d</xliff:g>:<xliff:g id="MINUTES">%2$02d</xliff:g>:<xliff:g id="SECONDS">%3$02d</xliff:g></string>
     <string name="minutes_seconds"><xliff:g id="MINUTES">%1$d</xliff:g>:<xliff:g id="SECONDS">%2$02d</xliff:g></string>
+    <string name="seconds"><xliff:g id="seconds" example="44">%d</xliff:g></string>
     <string-array name="sw_share_strings" translatable="true">
         <item>您就像閃電俠。</item>
         <item>享受辛勞的成果。</item>
@@ -243,7 +245,7 @@
     <string name="cities_activity_title">城市</string>
     <string name="clock_settings">時鐘</string>
     <string name="clock_style">樣式</string>
-    <string name="display_clock_seconds_pref">顯示時間 (包括秒)</string>
+    <string name="display_clock_seconds_pref">顯示時間（包括秒）</string>
     <string name="open_date_settings">變更日期和時間</string>
     <string-array name="clock_style_entries">
         <item>指針</item>
@@ -272,8 +274,8 @@
         <item>"波哥大"</item>
         <item>"東部時間"</item>
         <item>"委內瑞拉"</item>
-        <item>"大西洋時間 (巴巴多斯)"</item>
-        <item>"大西洋時間 (加拿大)"</item>
+        <item>"大西洋時間（巴巴多斯）"</item>
+        <item>"大西洋時間（加拿大）"</item>
         <item>"馬瑙斯"</item>
         <item>"聖地牙哥"</item>
         <item>"紐芬蘭"</item>
@@ -303,7 +305,7 @@
         <item>"巴格達"</item>
         <item>"莫斯科"</item>
         <item>"科威特"</item>
-        <item>"奈羅比"</item>
+        <item>"內羅比"</item>
         <item>"德黑蘭"</item>
         <item>"巴庫"</item>
         <item>"第比利斯"</item>
@@ -366,12 +368,12 @@
     <string name="timers_in_use"><xliff:g id="NUMBER">%d</xliff:g> 個計時器</string>
     <string name="screensaver_settings">螢幕保護設定</string>
     <string name="night_mode_title">夜間模式</string>
-    <string name="night_mode_summary">螢幕亮度非常低 (昏暗的室內環境適用)</string>
+    <string name="night_mode_summary">螢幕亮度非常低（昏暗的室內環境適用）</string>
     <string name="expand_alarm">展開鬧鐘</string>
     <string name="collapse_alarm">收合鬧鐘</string>
     <string name="alarm_undo">復原</string>
     <string name="alarm_deleted">已刪除鬧鐘</string>
-    <string name="world_day_of_week_label">/ <xliff:g id="LABEL">%s</xliff:g></string>
+    <string name="world_day_of_week_label"> / <xliff:g id="label">%s</xliff:g></string>
     <string name="world_time_ahead">早 <xliff:g id="TIME">%1$s</xliff:g></string>
     <string name="world_time_behind">遲 <xliff:g id="TIME">%1$s</xliff:g></string>
     <string name="world_hours_minutes_ahead">早 <xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g></string>

@@ -21,7 +21,9 @@
         <item>忽略</item>
         <item>無</item>
     </string-array>
+    <string name="alarm_missed_channel">已錯過的鬧鐘</string>
     <string name="alarm_snooze_channel">已延後的鬧鐘</string>
+    <string name="timer_channel">計時器</string>
     <string name="add_label">新增標籤</string>
     <string name="dialog_permissions_title">權限</string>
     <string name="dialog_permissions_ask">再次詢問</string>
@@ -31,7 +33,16 @@
     <string name="selected">已選取</string>
     <string name="more_options">更多選項</string>
     <string name="clock_brightness_percentage">%s%%</string>
+    <string name="night_mode_enabled_title">已啟用</string>
+    <string name="bold_text_title">粗體文字</string>
+    <string name="night_mode_brightness_text_title">亮度</string>
     <string name="clock_color_title">顏色</string>
+    <string-array name="clock_color_entries">
+        <item>白色</item>
+        <item>紅色</item>
+        <item>綠色</item>
+        <item>藍色</item>
+    </string-array>
     <string name="screensaver_settings_title">螢幕保護程式</string>
     <string name="screensaver_preview">預覽</string>
     <string name="screensaver_preview_summary">立即開啟螢幕保護程式</string>
