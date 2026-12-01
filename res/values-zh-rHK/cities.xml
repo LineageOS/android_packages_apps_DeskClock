@@ -38,7 +38,7 @@
   <string name="C21">8劃<xliff:g id="SEPARATOR">=</xliff:g>拉各斯<xliff:g id="TIMEZONE">|Africa/Lagos</xliff:g></string>
   <string name="C22">10劃<xliff:g id="SEPARATOR">=</xliff:g>馬塞魯<xliff:g id="TIMEZONE">|Africa/Maseru</xliff:g></string>
   <string name="C23">15劃<xliff:g id="SEPARATOR">=</xliff:g>摩加迪沙<xliff:g id="TIMEZONE">|Africa/Mogadishu</xliff:g></string>
-  <string name="C24">8劃<xliff:g id="SEPARATOR">=</xliff:g>奈羅比<xliff:g id="TIMEZONE">|Africa/Nairobi</xliff:g></string>
+  <string name="C24">4劃<xliff:g id="SEPARATOR">=</xliff:g>內羅比<xliff:g id="TIMEZONE">|Africa/Nairobi</xliff:g></string>
   <string name="C25">13劃<xliff:g id="SEPARATOR">=</xliff:g>聖多美<xliff:g id="TIMEZONE">|Africa/Sao_Tome</xliff:g></string>
   <string name="C26">7劃<xliff:g id="SEPARATOR">=</xliff:g>廷巴克圖<xliff:g id="TIMEZONE">|Africa/Timbuktu</xliff:g></string>
   <string name="C27">8劃<xliff:g id="SEPARATOR">=</xliff:g>的黎波里<xliff:g id="TIMEZONE">|Africa/Tripoli</xliff:g></string>
@@ -58,17 +58,17 @@
   <string name="C43">13劃<xliff:g id="SEPARATOR">=</xliff:g>道森溪<xliff:g id="TIMEZONE">|America/Dawson_Creek</xliff:g></string>
   <string name="C44">4劃<xliff:g id="SEPARATOR">=</xliff:g>丹佛<xliff:g id="TIMEZONE">|America/Denver</xliff:g></string>
   <string name="C45">8劃<xliff:g id="SEPARATOR">=</xliff:g>底特律<xliff:g id="TIMEZONE">|America/Detroit</xliff:g></string>
-  <string name="C46">6劃<xliff:g id="SEPARATOR">=</xliff:g>多明尼加<xliff:g id="TIMEZONE">|America/Dominica</xliff:g></string>
+  <string name="C46">6劃<xliff:g id="SEPARATOR">=</xliff:g>多米尼克<xliff:g id="TIMEZONE">|America/Dominica</xliff:g></string>
   <string name="C47">10劃<xliff:g id="SEPARATOR">=</xliff:g>埃德蒙頓<xliff:g id="TIMEZONE">|America/Edmonton</xliff:g></string>
   <string name="C48">18劃<xliff:g id="SEPARATOR">=</xliff:g>薩爾瓦多<xliff:g id="TIMEZONE">|America/El_Salvador</xliff:g></string>
   <string name="C49">14劃<xliff:g id="SEPARATOR">=</xliff:g>福塔萊薩<xliff:g id="TIMEZONE">|America/Fortaleza</xliff:g></string>
   <string name="C50">3劃<xliff:g id="SEPARATOR">=</xliff:g>大特克<xliff:g id="TIMEZONE">|America/Grand_Turk</xliff:g></string>
-  <string name="C51">10劃<xliff:g id="SEPARATOR">=</xliff:g>格瑞納達<xliff:g id="TIMEZONE">|America/Grenada</xliff:g></string>
+  <string name="C51">10劃<xliff:g id="SEPARATOR">=</xliff:g>格林納達<xliff:g id="TIMEZONE">|America/Grenada</xliff:g></string>
   <string name="C52">6劃<xliff:g id="SEPARATOR">=</xliff:g>危地馬拉城<xliff:g id="TIMEZONE">|America/Guatemala</xliff:g></string>
   <string name="C53">6劃<xliff:g id="SEPARATOR">=</xliff:g>圭亞那<xliff:g id="TIMEZONE">|America/Guyana</xliff:g></string>
   <string name="C54">9劃<xliff:g id="SEPARATOR">=</xliff:g>哈利法克斯<xliff:g id="TIMEZONE">|America/Halifax</xliff:g></string>
   <string name="C55">9劃<xliff:g id="SEPARATOR">=</xliff:g>哈瓦那<xliff:g id="TIMEZONE">|America/Havana</xliff:g></string>
-  <string name="C56">6劃<xliff:g id="SEPARATOR">=</xliff:g>印第安納波利<xliff:g id="TIMEZONE">|America/Indiana/Indianapolis</xliff:g></string>
+  <string name="C56">6劃<xliff:g id="SEPARATOR">=</xliff:g>印第安納波利斯<xliff:g id="TIMEZONE">|America/Indiana/Indianapolis</xliff:g></string>
   <string name="C57">16劃<xliff:g id="SEPARATOR">=</xliff:g>諾克斯<xliff:g id="TIMEZONE">|America/Indiana/Knox</xliff:g></string>
   <string name="C58">10劃<xliff:g id="SEPARATOR">=</xliff:g>馬倫哥<xliff:g id="TIMEZONE">|America/Indiana/Marengo</xliff:g></string>
   <string name="C59">13劃<xliff:g id="SEPARATOR">=</xliff:g>聖彼得堡<xliff:g id="TIMEZONE">|America/Indiana/Petersburg</xliff:g></string>
@@ -248,7 +248,7 @@
   <string name="C238">4劃<xliff:g id="SEPARATOR">=</xliff:g>巴爾的摩<xliff:g id="TIMEZONE">|America/New_York</xliff:g></string>
   <string name="C239">10劃<xliff:g id="SEPARATOR">=</xliff:g>納什維爾<xliff:g id="TIMEZONE">|America/Chicago</xliff:g></string>
   <string name="C240">11劃<xliff:g id="SEPARATOR">=</xliff:g>密爾沃基<xliff:g id="TIMEZONE">|America/Chicago</xliff:g></string>
-  <string name="C241">12劃<xliff:g id="SEPARATOR">=</xliff:g>奥克拉荷馬城<xliff:g id="TIMEZONE">|America/Chicago</xliff:g></string>
+  <string name="C241">13劃<xliff:g id="SEPARATOR">=</xliff:g>奧克拉荷馬城<xliff:g id="TIMEZONE">|America/Chicago</xliff:g></string>
   <string name="C242">8劃<xliff:g id="SEPARATOR">=</xliff:g>拉斯維加斯<xliff:g id="TIMEZONE">|America/Los_Angeles</xliff:g></string>
   <string name="C243">8劃<xliff:g id="SEPARATOR">=</xliff:g>阿爾伯克基<xliff:g id="TIMEZONE">|America/Denver</xliff:g></string>
   <string name="C244">14劃<xliff:g id="SEPARATOR">=</xliff:g>圖森<xliff:g id="TIMEZONE">|MST</xliff:g></string>
@@ -291,7 +291,7 @@
   <string name="C281">9劃<xliff:g id="SEPARATOR">=</xliff:g>美景市<xliff:g id="TIMEZONE">|America/Sao_Paulo</xliff:g></string>
   <string name="C282">13劃<xliff:g id="SEPARATOR">=</xliff:g>聖地牙哥<xliff:g id="TIMEZONE">|America/Santiago</xliff:g></string>
   <string name="C283">14劃<xliff:g id="SEPARATOR">=</xliff:g>蒙羅維亞<xliff:g id="TIMEZONE">|Africa/Monrovia</xliff:g></string>
-  <string name="C284">5劃<xliff:g id="SEPARATOR">=</xliff:g>可倫坡<xliff:g id="TIMEZONE">|Asia/Colombo</xliff:g></string>
+  <string name="C284">10劃<xliff:g id="SEPARATOR">=</xliff:g>哥林堡<xliff:g id="TIMEZONE">|Asia/Colombo</xliff:g></string>
   <string name="C285">8劃<xliff:g id="SEPARATOR">=</xliff:g>奇瓦瓦<xliff:g id="TIMEZONE">|America/Chihuahua</xliff:g></string>
   <string name="C286">18劃<xliff:g id="SEPARATOR">=</xliff:g>薩爾瓦多<xliff:g id="TIMEZONE">|America/Sao_Paulo</xliff:g></string>
   <string name="C287">5劃<xliff:g id="SEPARATOR">=</xliff:g>古爾岡<xliff:g id="TIMEZONE">|Asia/Kolkata</xliff:g></string>
@@ -334,9 +334,9 @@
   <string name="C325">10劃<xliff:g id="SEPARATOR">=</xliff:g>恩吉魯穆德<xliff:g id="TIMEZONE">|Pacific/Palau</xliff:g></string>
   <string name="C326">5劃<xliff:g id="SEPARATOR">=</xliff:g>尼亞美<xliff:g id="TIMEZONE">|Africa/Niamey</xliff:g></string>
   <string name="C327">5劃<xliff:g id="SEPARATOR">=</xliff:g>尼科西亞<xliff:g id="TIMEZONE">|Europe/Nicosia</xliff:g></string>
-  <string name="C328">8劃<xliff:g id="SEPARATOR">=</xliff:g>或索<xliff:g id="TIMEZONE">|Africa/Nouakchott</xliff:g></string>
+  <string name="C328">7劃<xliff:g id="separator">=</xliff:g>努瓦克肖特<xliff:g id="timezone">|Africa/Nouakchott</xliff:g></string>
   <string name="C329">7劃<xliff:g id="SEPARATOR">=</xliff:g>努庫阿洛法<xliff:g id="TIMEZONE">|Pacific/Tongatapu</xliff:g></string>
-  <string name="C330">5劃<xliff:g id="SEPARATOR">=</xliff:g>布基納法索<xliff:g id="TIMEZONE">|Africa/Ouagadougou</xliff:g></string>
+  <string name="C330">5劃<xliff:g id="separator">=</xliff:g>瓦加杜古<xliff:g id="timezone">|Africa/Ouagadougou</xliff:g></string>
   <string name="C331">8劃<xliff:g id="SEPARATOR">=</xliff:g>帕利基爾<xliff:g id="TIMEZONE">|Pacific/Noumea</xliff:g></string>
   <string name="C332">12劃<xliff:g id="SEPARATOR">=</xliff:g>菲利普斯堡<xliff:g id="TIMEZONE">|America/Lower_Princes</xliff:g></string>
   <string name="C333">8劃<xliff:g id="SEPARATOR">=</xliff:g>波德戈里察<xliff:g id="TIMEZONE">|Europe/Podgorica</xliff:g></string>
@@ -345,12 +345,12 @@
   <string name="C336">8劃<xliff:g id="SEPARATOR">=</xliff:g>波圖奴埠<xliff:g id="TIMEZONE">|Africa/Porto-Novo</xliff:g></string>
   <string name="C337">12劃<xliff:g id="SEPARATOR">=</xliff:g>普里什蒂納<xliff:g id="TIMEZONE">|Europe/Belgrade</xliff:g></string>
   <string name="C338">19劃<xliff:g id="SEPARATOR">=</xliff:g>羅索<xliff:g id="TIMEZONE">|America/Dominica</xliff:g></string>
-  <string name="C339">13劃<xliff:g id="SEPARATOR">=</xliff:g>塔什幹<xliff:g id="TIMEZONE">|Asia/Tashkent</xliff:g></string>
+  <string name="C339">13劃<xliff:g id="SEPARATOR">=</xliff:g>塔什干<xliff:g id="TIMEZONE">|Asia/Tashkent</xliff:g></string>
   <string name="C340">11劃<xliff:g id="SEPARATOR">=</xliff:g>第比利斯<xliff:g id="TIMEZONE">|Asia/Tbilisi</xliff:g></string>
   <string name="C341">7劃<xliff:g id="SEPARATOR">=</xliff:g>廷布<xliff:g id="TIMEZONE">|Asia/Thimphu</xliff:g></string>
   <string name="C342">6劃<xliff:g id="SEPARATOR">=</xliff:g>地拉那<xliff:g id="TIMEZONE">|Europe/Tirane</xliff:g></string>
   <string name="C343">12劃<xliff:g id="SEPARATOR">=</xliff:g>華杜茲<xliff:g id="TIMEZONE">|Europe/Vaduz</xliff:g></string>
-  <string name="C344">5劃<xliff:g id="SEPARATOR">=</xliff:g>永珍<xliff:g id="TIMEZONE">|Asia/Vientiane</xliff:g></string>
+  <string name="C344">13劃<xliff:g id="SEPARATOR">=</xliff:g>萬象<xliff:g id="TIMEZONE">|Asia/Vientiane</xliff:g></string>
   <string name="C345">13劃<xliff:g id="SEPARATOR">=</xliff:g>溫荷克<xliff:g id="TIMEZONE">|Africa/Windhoek</xliff:g></string>
   <string name="C346">9劃<xliff:g id="SEPARATOR">=</xliff:g>耶溫得<xliff:g id="TIMEZONE">|Africa/Douala</xliff:g></string>
   <string name="C347">9劃<xliff:g id="SEPARATOR">=</xliff:g>亞倫區<xliff:g id="TIMEZONE">|Pacific/Nauru</xliff:g></string>
