@@ -388,7 +388,7 @@
     <string name="world_hours_yesterday">Dünən, <xliff:g id="TIME">%1$s</xliff:g></string>
     <string name="next_alarm_description">Sonrakı Siqnal: <xliff:g id="ALARM_TIME">%s</xliff:g></string>
     <string name="no_alarms">Zəng yoxdur</string>
-    <string name="invalid_time">Yanlış vaxt <xliff:g id="INVALID_HOUR">%1$d</xliff:g>:<xliff:g id="INVALID_MINUTES">%2$d</xliff:g> <xliff:g id="INVALID_AMPM">%3$s</xliff:g></string>
+    <string name="invalid_time">Keçərsiz vaxt <xliff:g id="invalid_hour" example="25">%1$d</xliff:g>:<xliff:g id="invalid_minutes" example="63">%2$d</xliff:g> <xliff:g id="invalid_ampm" example="PM">%3$s</xliff:g></string>
     <string name="no_alarm_at"><xliff:g id="ALARM_TIME_HOUR">%1$d</xliff:g>:<xliff:g id="ALARM_TIME_MINUTES">%2$d</xliff:g> vaxtına siqnal yoxdur</string>
     <string name="no_scheduled_alarms">Planlaşdırılmış siqnal yoxdur</string>
     <string name="no_label_specified">Heç bir etiket təyin edilməyib.</string>
@@ -402,8 +402,8 @@
         <item quantity="other"><xliff:g id="NUMBER">%d</xliff:g> taymer silindi</item>
     </plurals>
     <string name="timer_deleted">Vaxtölçən silindi</string>
-    <string name="invalid_timer_length">Yanlış vaxtölçən müddəti</string>
-    <string name="invalid_timer">Yanlış taymer seçildi</string>
+    <string name="invalid_timer_length">Keçərsiz taymer uzunluğu</string>
+    <string name="invalid_timer">Keçərsiz taymer seçildi</string>
     <string name="no_expired_timers">Vaxtı bitmiş taymer yoxdur</string>
     <string name="alarm_cant_be_dismissed_still_more_than_24_hours_away"><xliff:g id="ALARM_TIME">%s</xliff:g> siqnalı hələ deaktiv edilə bilməz, 24 saatdan artıq vaxt qalıb.</string>
     <string name="dismiss_alarm">Zəngli saatı ləğv edin</string>
