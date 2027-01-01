@@ -40,15 +40,15 @@
         <item quantity="one">1 dəq</item>
         <item quantity="other"><xliff:g id="NUMBER">%d</xliff:g> dəq</item>
     </plurals>
-    <string name="alarm_alert_off_text">Alarm deaktiv</string>
+    <string name="alarm_alert_off_text">Alarm sönülüdür</string>
     <string name="alarm_alert_snooze_text">Təxirə sal</string>
     <plurals name="alarm_alert_snooze_set">
         <item quantity="one">1 dəqiqəlik ertələmə.</item>
         <item quantity="other"><xliff:g id="MINUTES">%d</xliff:g> dəqiqəlik ertələmə.</item>
     </plurals>
     <string name="alarm_alert_snooze_until"><xliff:g id="TIME">%s</xliff:g> qədər təxirə salma</string>
-    <string name="alarm_alert_predismiss_title">Gələcək zənglər</string>
-    <string name="missed_alarm_has_been_deleted">Buraxdığınız zəng silindi</string>
+    <string name="alarm_alert_predismiss_title">Yaxınlaşan zəngli saat</string>
+    <string name="missed_alarm_has_been_deleted">Buraxdığınız zəngli saat silindi</string>
     <string name="timer_notifications_less_min">Bir dəqiqədən az qaldı.</string>
     <string name="timer_notifications_hours"><xliff:g id="HOURS">%1$s</xliff:g><xliff:g id="REMAINING"> %3$s</xliff:g></string>
     <string name="timer_notifications_minutes"><xliff:g id="MINUTES">%2$s</xliff:g><xliff:g id="REMAINING"> %3$s</xliff:g></string>
@@ -63,14 +63,14 @@
     <string name="timer_remaining_single">qaldı</string>
     <string name="timer_remaining_multiple">qaldı</string>
     <string-array name="alarm_set">
-        <item>Siqnalı ən az 1 dəqiqə sonraya qur.</item>
-        <item>Siqnalı <xliff:g id="DAYS">%1$s</xliff:g> sonraya qur.</item>
-        <item>Siqnalı <xliff:g id="HOURS">%2$s</xliff:g> sonraya qur.</item>
-        <item>Siqnalı <xliff:g id="DAYS">%1$s</xliff:g> və <xliff:g id="HOURS">%2$s</xliff:g> sonraya qur.</item>
-        <item>Siqnalı <xliff:g id="MINUTES">%3$s</xliff:g> sonraya qur.</item>
-        <item>Siqnalı <xliff:g id="DAYS">%1$s</xliff:g> və <xliff:g id="MINUTES">%3$s</xliff:g> sonraya qur.</item>
-        <item>Siqnalı <xliff:g id="HOURS">%2$s</xliff:g> və <xliff:g id="MINUTES">%3$s</xliff:g> sonraya qur.</item>
-        <item>Siqnalı <xliff:g id="DAYS">%1$s</xliff:g>, <xliff:g id="HOURS">%2$s</xliff:g> və <xliff:g id="MINUTES">%3$s</xliff:g> sonraya qur.</item>
+        <item>Zəngli saat 1 dəqiqədən az müddətə qurulub.</item>
+        <item>Zəngli saat <xliff:g id="DAYS">%1$s</xliff:g> sonraya qurulub.</item>
+        <item>Zəngli saat <xliff:g id="HOURS">%2$s</xliff:g> sonraya qurulub.</item>
+        <item>Zəngli saat <xliff:g id="DAYS" example="2 days">%1$s</xliff:g> və <xliff:g id="HOURS" example="2 hours">%2$s</xliff:g> sonraya qurulub.</item>
+        <item>Zəngli saat <xliff:g id="MINUTES">%3$s</xliff:g> sonraya qurulub.</item>
+        <item>Zəngli saat <xliff:g id="DAYS" example="2 days">%1$s</xliff:g> və <xliff:g id="MINUTES" example="2 minutes">%3$s</xliff:g> sonraya qurulub.</item>
+        <item>Zəngli saat <xliff:g id="HOURS" example="2 hours">%2$s</xliff:g> və <xliff:g id="MINUTES" example="2 minutes">%3$s</xliff:g> sonraya qurulub.</item>
+        <item>Zəngli saat <xliff:g id="DAYS" example="2 days">%1$s</xliff:g>, <xliff:g id="HOURS" example="2 hours">%2$s</xliff:g> və <xliff:g id="MINUTES" example="2 minutes">%3$s</xliff:g> sonraya qurulub.</item>
     </string-array>
     <plurals name="days">
         <item quantity="one">1 gün</item>
@@ -172,12 +172,12 @@
         <item>Bazar</item>
         <item>Bazar Ertəsi</item>
     </string-array>
-    <string name="alarm_volume_title">Siqnal səsi</string>
+    <string name="alarm_volume_title">Zəngli saat həcmi</string>
     <string name="silent_ringtone_title">Səssiz</string>
     <string name="unknown_ringtone_title">Naməlum</string>
-    <string name="alarm_volume_muted">Siqnal susturulub</string>
+    <string name="alarm_volume_muted">Zəngli saat susturulub</string>
     <string name="unmute_alarm_volume">Susdurmayın</string>
-    <string name="silent_default_alarm_ringtone">Defolt siqnal səssiz rejimdədir</string>
+    <string name="silent_default_alarm_ringtone">İlkin zəngli saat səssiz rejimdədir </string>
     <string name="change_setting_action">Dəyişin</string>
     <string name="app_notifications_blocked">Saat bildirişləri blok edilib</string>
     <string name="alarms_blocked_by_dnd">Cihaz tam səssiz rejimə ayarlanıb</string>
@@ -189,11 +189,11 @@
     </string-array>
     <string name="label_description">Etiket</string>
     <string name="ringtone_description">Zəng səsi</string>
-    <string name="menu_alarm">Zəng</string>
+    <string name="menu_alarm">Zəngli saat</string>
     <string name="menu_timer">Vaxtölçən</string>
     <string name="menu_clock">Saat</string>
     <string name="menu_stopwatch">Saniyəölçən</string>
-    <string name="button_alarms">Siqnal əlavə edin</string>
+    <string name="button_alarms">Zəngli saat əlavə et</string>
     <string name="button_cities">Şəhərlər</string>
     <string name="menu_item_settings">Ayarlar</string>
     <string name="menu_item_night_mode">Ekran qoruyucu</string>
@@ -353,8 +353,8 @@
         <item>"Tonqa"</item>
         <item>"Cakarta"</item>
     </string-array>
-    <string name="shortcut_new_alarm_short">Yeni siqnal</string>
-    <string name="shortcut_new_alarm_long">Yeni siqnal yaradın</string>
+    <string name="shortcut_new_alarm_short">Yeni zəngli saat</string>
+    <string name="shortcut_new_alarm_long">Yeni zəngli saat yarat</string>
     <string name="shortcut_new_timer_short">Yeni taymer</string>
     <string name="shortcut_new_timer_long">Yeni taymer yaradın</string>
     <string name="shortcut_start_stopwatch_short">Başladın</string>
@@ -363,7 +363,7 @@
     <string name="shortcut_pause_stopwatch_long">Saniyəölçəni durdurun</string>
     <string name="shortcut_start_screensaver_short">Ekran qoruyucu</string>
     <string name="shortcut_start_screensaver_long">Ekran qoruyucunu başladın</string>
-    <string name="alarm_settings">Siqnallar</string>
+    <string name="alarm_settings">Zəngli saatlar</string>
     <string name="timer_service_desc">Taymer bildirişlərindən fəaliyyətlər icra olunur.</string>
     <string name="stopwatch_service_desc">Saniyəölçən bildirişlərindən fəaliyyətlər icra olunur.</string>
     <string name="swn_paused">Durduruldu</string>
@@ -378,10 +378,10 @@
     <string name="screensaver_settings">Ekran qoruyucu ayarları</string>
     <string name="night_mode_title">Gecə rejimi</string>
     <string name="night_mode_summary">Çox zəif ekran (qaranlıq otaqlar üçün)</string>
-    <string name="expand_alarm">Siqnalı genişlət</string>
-    <string name="collapse_alarm">Siqnalı sıradan çıxar</string>
+    <string name="expand_alarm">Zəngli saatı genişləndir</string>
+    <string name="collapse_alarm">Zəngli saatı yığcamlaşdır</string>
     <string name="alarm_undo">geri gətir</string>
-    <string name="alarm_deleted">Siqnal silindi.</string>
+    <string name="alarm_deleted">Zəngli saat silindi</string>
     <string name="world_day_of_week_label">/ <xliff:g id="LABEL">%s</xliff:g></string>
     <string name="world_time_ahead"><xliff:g id="TIME">%1$s</xliff:g> irəlidə</string>
     <string name="world_time_behind"><xliff:g id="TIME">%1$s</xliff:g> geridə</string>
@@ -389,16 +389,16 @@
     <string name="world_hours_minutes_behind"><xliff:g id="HOURS">%1$s</xliff:g> <xliff:g id="MINUTES">%2$s</xliff:g> geridə</string>
     <string name="world_hours_tomorrow">Sabah saat <xliff:g id="TIME">%1$s</xliff:g></string>
     <string name="world_hours_yesterday">Dünən, <xliff:g id="TIME">%1$s</xliff:g></string>
-    <string name="next_alarm_description">Sonrakı Siqnal: <xliff:g id="ALARM_TIME">%s</xliff:g></string>
-    <string name="no_alarms">Zəng yoxdur</string>
+    <string name="next_alarm_description">Yeni zəngli saat: <xliff:g id="alarm_time" example="Wed 8:00am">%s</xliff:g></string>
+    <string name="no_alarms">Zəngli saat yoxdur</string>
     <string name="invalid_time">Keçərsiz vaxt <xliff:g id="invalid_hour" example="25">%1$d</xliff:g>:<xliff:g id="invalid_minutes" example="63">%2$d</xliff:g> <xliff:g id="invalid_ampm" example="PM">%3$s</xliff:g></string>
-    <string name="no_alarm_at"><xliff:g id="ALARM_TIME_HOUR">%1$d</xliff:g>:<xliff:g id="ALARM_TIME_MINUTES">%2$d</xliff:g> vaxtına siqnal yoxdur</string>
-    <string name="no_scheduled_alarms">Planlaşdırılmış siqnal yoxdur</string>
+    <string name="no_alarm_at"><xliff:g id="alarm_time_hour" example="14">%1$d</xliff:g>:<xliff:g id="alarm_time_minutes" example="23">%2$d</xliff:g> üçün zəngli saat yoxdur</string>
+    <string name="no_scheduled_alarms">Planlanan zəngli saat yoxdur</string>
     <string name="no_label_specified">Heç bir etiket təyin edilməyib.</string>
-    <string name="no_alarms_with_label">Etiketə aid heç bir alarm yoxdur</string>
-    <string name="no_alarm_scheduled_for_this_time">Bu vaxt üçün heç bir siqnal təyin olunmayıb</string>
-    <string name="alarm_is_dismissed"><xliff:g id="ALARM_TIME">%s</xliff:g> siqnal deaktiv edildi</string>
-    <string name="alarm_is_set">Alarm <xliff:g id="ALARM_TIME">%s</xliff:g> üçün qurulub</string>
+    <string name="no_alarms_with_label">Etiketi olan zəngli saat yoxdur</string>
+    <string name="no_alarm_scheduled_for_this_time">Bu vaxt üçün planlanan zəngli saat yoxdur</string>
+    <string name="alarm_is_dismissed"><xliff:g id="alarm_time" example="14:20">%s</xliff:g> zəngli saat söndürüldü</string>
+    <string name="alarm_is_set"><xliff:g id="alarm_time" example="14:20">%s</xliff:g> üçün zəngli saat qurulub</string>
     <string name="timer_created">Vaxtölçən yaradıldı</string>
     <plurals name="expired_timers_dismissed">
         <item quantity="one">Taymer silindi</item>
@@ -408,9 +408,9 @@
     <string name="invalid_timer_length">Keçərsiz taymer uzunluğu</string>
     <string name="invalid_timer">Keçərsiz taymer seçildi</string>
     <string name="no_expired_timers">Vaxtı bitmiş taymer yoxdur</string>
-    <string name="alarm_cant_be_dismissed_still_more_than_24_hours_away"><xliff:g id="ALARM_TIME">%s</xliff:g> siqnalı hələ deaktiv edilə bilməz, 24 saatdan artıq vaxt qalıb.</string>
-    <string name="dismiss_alarm">Zəngli saatı ləğv edin</string>
-    <string name="pick_alarm_to_dismiss">Kənarlaşdırmaq üçün siqnal seçin</string>
-    <string name="no_firing_alarms">Heç bir yanğın siqnalı yoxdur</string>
-    <string name="alarm_is_snoozed"><xliff:g id="ALARM_TIME">%s</xliff:g> siqnal 10 dəqiqəlik ertələndi</string>
+    <string name="alarm_cant_be_dismissed_still_more_than_24_hours_away"><xliff:g id="alarm_time" example="14:20">%s</xliff:g> üçün zəngli saat hələ söndürülə bilmir, hələ 24 saatdan çox vaxt var</string>
+    <string name="dismiss_alarm">Zəngli saatı söndür</string>
+    <string name="pick_alarm_to_dismiss">Söndürüləcək zəngli saat seç</string>
+    <string name="no_firing_alarms">Çalan zəngli saat yoxdur</string>
+    <string name="alarm_is_snoozed"><xliff:g id="alarm_time" example="14:20">%s</xliff:g> zəngli saatı 10 dəqiqəlik ertələndi</string>
 </resources>
