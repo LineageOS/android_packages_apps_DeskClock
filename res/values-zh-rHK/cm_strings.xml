@@ -23,6 +23,7 @@
     </string-array>
     <string name="alarm_missed_channel">已錯過的鬧鐘</string>
     <string name="alarm_snooze_channel">已延後的鬧鐘</string>
+    <string name="stopwatch_channel">碼錶</string>
     <string name="timer_channel">計時器</string>
     <string name="add_label">新增標籤</string>
     <string name="dialog_permissions_title">權限</string>
